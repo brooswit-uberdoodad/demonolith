@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Demonolith • The Reliquary</title>
+<style>
+body{margin:0;background:#0d0b13;color:#ffe9be;overflow:hidden;font:14px Georgia;text-align:center;user-select:none}
+canvas{display:block;cursor:crosshair}aside{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse,transparent 44%,#08040e99);text-shadow:0 2px 6px black}
+header,footer,main{position:absolute;width:100%}header{top:4%;letter-spacing:.26em;font:small-caps 17px Georgia}b{color:#ffce74;letter-spacing:.4em}main{bottom:14%}footer{bottom:4%;font:12px system-ui;letter-spacing:.13em;color:#f4e5d4}
+h1{font-weight:400;font-size:clamp(32px,6vw,96px);letter-spacing:.18em;margin:0 0 .18em .18em;text-shadow:0 3px 12px black}
+p{letter-spacing:.1em;font-size:17px}button{background:#130f18dd;color:#ffe3a7;border:1px solid #c0985e;padding:14px 30px;font:13px Georgia;letter-spacing:.22em;pointer-events:auto;cursor:pointer}button:hover{background:#58351f}
+i{position:absolute;top:50%;left:50%;border:1px solid white;width:5px;height:5px;transform:translate(-50%,-50%) rotate(45deg)}
+[hidden]{display:none}
+#map{position:absolute;right:2%;top:5%;width:min(22vw,240px);background:#100c16ec;border:1px solid #af854f}footer{letter-spacing:.06em;padding:0 2%;box-sizing:border-box}</style>
+<aside><canvas id="map" width="240" height="278"></canvas><header>THE RELIQUARY<br><b>◇ ◇ ◇</b></header><i hidden></i>
+<main><h1>DEMONOLITH</h1><p>Find one seal below and two upstairs. Return to the gate.</p><button disabled>LOADING</button></main>
+<footer>WASD &nbsp; MOVE　 /　 MOUSE OR ARROWS &nbsp; LOOK　 /　 SHIFT &nbsp; RUN　 /　 SPACE &nbsp; JUMP　 /　 M &nbsp; MAP　 /　 ESC &nbsp; PAUSE　 /　 N &nbsp; NEW SEED IN MENU</footer></aside>
+<script type="module" src="game.js"></script></html>
+

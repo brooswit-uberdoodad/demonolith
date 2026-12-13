@@ -1,0 +1,1 @@
+{"name":"demonolith","type":"module","scripts":{"start":"bun serve.js"},"dependencies":{"three":"0.158.0"}}
